@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "count": 9,
+    "count": 11,
     "note": "人工审核队列；DeepSeek 仅写 AI 建议，不自动通过或拒绝。"
   },
   "pending": [
@@ -305,6 +305,81 @@
       "ai_review_fingerprint": "648f82b5ff03f8f3837a213560affdb84cc6cd19b5a08a6099364c1c4a477b14",
       "ai_brand_id": "devpost",
       "ai_kind": "国际赛事"
+    },
+    {
+      "id": "devpost-unknown-836cd7ef2149",
+      "brand_id": "devpost",
+      "edition": "2026",
+      "track_id": "devpost-32236",
+      "name": "thanksgiving thank you hackathon",
+      "kind": "国际赛事",
+      "info_channel": "官方渠道",
+      "organizer": "shrimat koti",
+      "link": "https://thanksgiving-hackathon.devpost.com/",
+      "active": true,
+      "last_checked": null,
+      "needs_review": true,
+      "draft": true,
+      "source_list": "devpost",
+      "source_list_name": "Devpost Hackathons",
+      "source_schedule_text": "Nov 27 - Dec 01, 2026",
+      "raw_schedule": {
+        "submission_period_dates": "Nov 27 - Dec 01, 2026",
+        "open_state": "open",
+        "time_left": null
+      },
+      "eligibility": "「thanksgiving thank you hackathon」由 shrimat koti 主办；资格与组队见活动页",
+      "description": "thanksgiving thank you hackathon，由 shrimat koti 在 Devpost 发起的在线黑客松。报名与规则以活动页为准。",
+      "ai_verdict": "REJECT",
+      "ai_confidence": "MEDIUM",
+      "ai_reason": "该活动是个人在 Devpost 上发起的通用在线黑客松，没有面向大学生的参赛资格说明，也不属于具体的高校竞赛或选拔赛道。",
+      "ai_model": "deepseek-flash",
+      "ai_reviewed_at": "2026-11-30T11:36:29Z",
+      "ai_review_fingerprint": "4e5fcc0796fe6450c376698185a47404e0e71ff6433cde3a61e7d60356420755",
+      "ai_kind": "国际赛事",
+      "ai_schedule": {
+        "registration_start": "2026-11-27",
+        "registration_end": "2026-12-01",
+        "competition_start": null,
+        "competition_end": null,
+        "schedule_source": "source",
+        "schedule_confidence": "high"
+      }
+    },
+    {
+      "id": "mlh-unknown-0d6642c3ac22",
+      "brand_id": "mlh",
+      "edition": "2027",
+      "track_id": "mlh-workday-internal-hackathon",
+      "name": "Workday Internal Hackathon",
+      "kind": "国际赛事",
+      "info_channel": "官方渠道",
+      "link": "https://connect.events.workday.com/aiaf",
+      "active": true,
+      "last_checked": null,
+      "needs_review": true,
+      "draft": true,
+      "source_list": "mlh",
+      "source_list_name": "MLH Hackathons",
+      "competition_start": "2026-11-30",
+      "competition_end": "2026-12-02",
+      "eligibility": "MLH 2027 赛季「Workday Internal Hackathon」；对象与组队见活动页",
+      "description": "Workday Internal Hackathon 为 MLH 2027 赛季认证黑客松。报名、赛程与规则以活动页为准。",
+      "ai_verdict": "REJECT",
+      "ai_confidence": "HIGH",
+      "ai_reason": "这是企业内部的 Workday Internal Hackathon，主要面向企业员工；不面向大学生开放报名，因此不属于大学生可参加的竞赛选拔机会。",
+      "ai_model": "deepseek-flash",
+      "ai_reviewed_at": "2026-11-30T11:36:52Z",
+      "ai_review_fingerprint": "5f3ebd70ae72afd93f5cf21a71e6d3e21bc340d13caeba09994f23778812ca3a",
+      "ai_kind": "国际赛事",
+      "ai_schedule": {
+        "registration_start": null,
+        "registration_end": null,
+        "competition_start": "2026-11-30",
+        "competition_end": "2026-12-02",
+        "schedule_source": "source",
+        "schedule_confidence": "high"
+      }
     }
   ]
 }
