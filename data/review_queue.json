@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "count": 11,
+    "count": 14,
     "note": "人工审核队列；DeepSeek 仅写 AI 建议，不自动通过或拒绝。"
   },
   "pending": [
@@ -380,6 +380,119 @@
         "schedule_source": "source",
         "schedule_confidence": "high"
       }
+    },
+    {
+      "id": "devpost-unknown-3a83474e597f",
+      "brand_id": "devpost",
+      "edition": "2026",
+      "track_id": "devpost-32248",
+      "name": "Artificiathon 2026",
+      "kind": "国际赛事",
+      "info_channel": "官方渠道",
+      "organizer": "Monta Vista",
+      "link": "https://artificiathon-2026.devpost.com/",
+      "active": true,
+      "last_checked": null,
+      "needs_review": true,
+      "draft": true,
+      "source_list": "devpost",
+      "source_list_name": "Devpost Hackathons",
+      "source_schedule_text": "Nov 29 - Dec 08, 2026",
+      "raw_schedule": {
+        "submission_period_dates": "Nov 29 - Dec 08, 2026",
+        "open_state": "open",
+        "time_left": null
+      },
+      "eligibility": "「Artificiathon 2026」由 Monta Vista 主办；资格与组队见活动页",
+      "description": "Artificiathon 2026，由 Monta Vista 在 Devpost 发起的在线黑客松。报名与规则以活动页为准。",
+      "ai_verdict": "REJECT",
+      "ai_confidence": "MEDIUM",
+      "ai_reason": "该活动由 Monta Vista 发起，属于高中/社区黑客松，未见面向大学生的报名说明，故不收录。",
+      "ai_model": "deepseek-flash",
+      "ai_reviewed_at": "2026-12-07T11:34:34Z",
+      "ai_review_fingerprint": "0e3ce9b0c64d2f7ee9deef6b96cb4987a88fa1b2cf569953e36389e3ae78bfdb",
+      "ai_brand_id": "devpost",
+      "ai_kind": "国际赛事",
+      "ai_schedule": {
+        "registration_start": "2026-11-29",
+        "registration_end": "2026-12-08",
+        "competition_start": null,
+        "competition_end": null,
+        "schedule_source": "source",
+        "schedule_confidence": "high"
+      }
+    },
+    {
+      "id": "devpost-unknown-1851815e7483",
+      "brand_id": "devpost",
+      "edition": "2026",
+      "track_id": "devpost-31796",
+      "name": "SafeSpace Hacks - Judges Needed",
+      "kind": "国际赛事",
+      "info_channel": "官方渠道",
+      "organizer": "SafeSpace",
+      "link": "https://safespace-hacks.devpost.com/",
+      "active": true,
+      "last_checked": null,
+      "needs_review": true,
+      "draft": true,
+      "source_list": "devpost",
+      "source_list_name": "Devpost Hackathons",
+      "source_schedule_text": "Oct 17 - Dec 09, 2026",
+      "raw_schedule": {
+        "submission_period_dates": "Oct 17 - Dec 09, 2026",
+        "open_state": "open",
+        "time_left": null
+      },
+      "eligibility": "「SafeSpace Hacks - Judges Needed」由 SafeSpace 主办；资格与组队见活动页",
+      "description": "SafeSpace Hacks - Judges Needed，由 SafeSpace 在 Devpost 发起的在线黑客松。报名与规则以活动页为准。",
+      "ai_verdict": "REJECT",
+      "ai_confidence": "MEDIUM",
+      "ai_reason": "该 Devpost 页面标题为“Judges Needed”，实际内容是为黑客松招募评委，并非面向大学生报名参赛的赛道或选拔机会。",
+      "ai_model": "deepseek-flash",
+      "ai_reviewed_at": "2026-12-07T11:34:50Z",
+      "ai_review_fingerprint": "27483f59647374ea98dfc96cb04f5f1594fa9217788fdef5bdede36f21731fbc",
+      "ai_kind": "国际赛事",
+      "ai_schedule": {
+        "registration_start": "2026-10-17",
+        "registration_end": "2026-12-09",
+        "competition_start": null,
+        "competition_end": null,
+        "schedule_source": "source",
+        "schedule_confidence": "high"
+      }
+    },
+    {
+      "id": "devpost-unknown-e08acf41b972",
+      "brand_id": "devpost",
+      "edition": "2026",
+      "track_id": "devpost-31767",
+      "name": "Westlake_Chaparrals_Hack",
+      "kind": "国际赛事",
+      "info_channel": "官方渠道",
+      "organizer": "Westlake High School",
+      "link": "https://chaparrals.devpost.com/",
+      "active": true,
+      "last_checked": null,
+      "needs_review": true,
+      "draft": true,
+      "source_list": "devpost",
+      "source_list_name": "Devpost Hackathons",
+      "source_schedule_text": "Dec 05 - 12, 2026",
+      "raw_schedule": {
+        "submission_period_dates": "Dec 05 - 12, 2026",
+        "open_state": "open",
+        "time_left": null
+      },
+      "eligibility": "「Westlake_Chaparrals_Hack」由 Westlake High School 主办；资格与组队见活动页",
+      "description": "Westlake_Chaparrals_Hack，由 Westlake High School 在 Devpost 发起的在线黑客松。报名与规则以活动页为准。",
+      "ai_verdict": "REJECT",
+      "ai_confidence": "HIGH",
+      "ai_reason": "该活动由 Westlake High School 在 Devpost 发起，面向高中生，不属于大学生可报名的竞赛机会。",
+      "ai_model": "deepseek-flash",
+      "ai_reviewed_at": "2026-12-07T11:35:04Z",
+      "ai_review_fingerprint": "b89452f5e4c2279d280a5b0bc621ebde77749be18c11cb6cbbccd04b9f1034dd",
+      "ai_kind": "国际赛事"
     }
   ]
 }
