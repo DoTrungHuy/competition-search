@@ -1,8 +1,8 @@
 {
-  "last_success_week": "2026-W51",
-  "last_success_at": "2026-12-15T01:27:34+08:00",
+  "last_success_week": "2026-W52",
+  "last_success_at": "2026-12-21T16:56:25+08:00",
   "source": "github-actions",
-  "run_url": "https://github.com/DoTrungHuy/competition-search/actions/runs/49347574255",
+  "run_url": "https://github.com/DoTrungHuy/competition-search/actions/runs/50764511203",
   "event": "schedule",
   "sources": {
     "campus": "success",
